@@ -1,4 +1,4 @@
-****Welcome to the k3dpr wiki!
+#**k3dpr wiki**
 
 ##Intro
 1. [Tools you need](Tools-you-need)
@@ -8,6 +8,9 @@
     * Printed parts.
 3. [Assembly](Assembly)
     * [Frame and plastic corners](Frame-and-plastic-corners)
-    * Y Axis
+    * [Y Axis](Y-Axis)
+    * [X Axis](X-Axis)
+    * [Z Axis](Z-Axis)
+    * [Extruder](Extruder)
 
 ***
