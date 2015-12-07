@@ -1,4 +1,4 @@
-Welcome to the k3dpr wiki!
+****Welcome to the k3dpr wiki!
 
 ##Intro
 1. [Tools you need](Tools-you-need)
