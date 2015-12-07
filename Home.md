@@ -6,8 +6,8 @@ Welcome to the k3dpr wiki!
     * Mechanics.
     * Electronics.
     * Printed parts.
-3. Assembly
-    * Alu frame and plastic corners
+3. [Assembly](../Assembly)
+    * [Alu frame and plastic corners](../)
     * Y Axis
 
 ***
