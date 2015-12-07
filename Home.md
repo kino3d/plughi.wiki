@@ -1,13 +1,13 @@
 Welcome to the k3dpr wiki!
 
 ##Intro
-1. [Tools you need](../Tools-you-need)
-2. [Printer Part list.](../Printer-Part-list)
+1. [Tools you need](Tools-you-need)
+2. [Printer Part list.](Printer-Part-list)
     * Mechanics.
     * Electronics.
     * Printed parts.
-3. [Assembly](../Assembly)
-    * [Alu frame and plastic corners](../)
+3. [Assembly](Assembly)
+    * [Alu frame and plastic corners](Alu)
     * Y Axis
 
 ***
