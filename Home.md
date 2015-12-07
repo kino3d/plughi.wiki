@@ -13,7 +13,7 @@
     * [Z Axis](Z-Axis)
     * [Extruder](Extruder)
 4. **[FAQ](4-FAQ)**
-5. **[Add-on](5-Add-on)**
+5. **[Add-on](Add-on)**
     * [Laser head](Laser-head)
     * [Milling head](Milling-head)
 
