@@ -1,4 +1,4 @@
-#**k3dpr wiki**
+#**Plughi wiki**
 
 ##Intro
 1. **[Tools you need](1.-Tools-you-need)**
