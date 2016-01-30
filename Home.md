@@ -16,6 +16,7 @@
 5. **[Add-on](5.-Add-on)**
     * [Laser head](5.1-Laser-head)
     * [Milling head](5.2-Milling-head)
+    * [Paste Extruder head](5.3-Paste-head) with the supervision of Andrea ;-) 
 
 
 ***
