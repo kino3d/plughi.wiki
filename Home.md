@@ -13,6 +13,7 @@
     * [Z Axis](3.4-Z-Axis)
     * [Extruder](3.5-Extruder)
     * [Cable management](3.6-CableManagement)
+      * [Cable chain](3.6.1-CableManagement_CableChain) 
 4. **[FAQ](4.-FAQ)**
 5. **[Add-on](5.-Add-on)**
     * [Laser head](5.1-Laser-head)
